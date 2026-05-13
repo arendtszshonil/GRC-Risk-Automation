@@ -1,0 +1,5 @@
+Asset,Criticality,CVE ID,CVSS Base Score,Total Risk Score
+IQ Retail Database,5,CVE-2021-44228,10.0,50.0
+Public Web Portal,4,CVE-2024-21413,9.8,39.2
+Consultant Laptop,3,CVE-2023-23397,9.8,29.4
+Office Printer,1,CVE-2022-24290,7.5,7.5
