@@ -1,9 +1,10 @@
 import requests
 import pandas as pd
 import time
+import matplotlib.pyplot as plt
+import seaborn as sns
 
-# 1. Define IQ's Mock Assets and Vulnerabilities
-# In a real scenario, this might come from a vulnerability scanner (like Nessus)
+# 1. Defining IQ's Mock Assets and Vulnerabilities
 data = [
     {"asset_name": "IQ Retail Database", "criticality": 5, "cve_id": "CVE-2021-44228"}, # Log4j
     {"asset_name": "Consultant Laptop", "criticality": 3, "cve_id": "CVE-2023-23397"}, # Outlook Vulnerability
@@ -54,5 +55,28 @@ df = df.sort_values(by="Total Risk Score", ascending=False)
 print("\n--- IQ PRIORITIZED RISK REGISTER ---")
 print(df)
 
-# Export to CSV for your GitHub repo
+# Export to CSV for GitHub repo
 df.to_csv("iq_risk_register.csv", index=False)
+# 4. Generate Risk Visualization
+print("Generating Risk Visualization...")
+
+# Set the style and size of the chart
+sns.set_theme(style="whitegrid")
+plt.figure(figsize=(10, 6))
+
+# Create a horizontal bar chart
+# The 'flare' palette automatically colors higher risks darker
+ax = sns.barplot(x="Total Risk Score", y="Asset", data=df, palette="flare")
+
+# Add titles and labels
+plt.title("IQ Asset Risk Prioritization", fontsize=16, fontweight='bold')
+plt.xlabel("Total Risk Score (Asset Criticality x CVSS)", fontsize=12)
+plt.ylabel("Business Asset", fontsize=12)
+
+# Save the image to folder
+plt.tight_layout()
+plt.savefig("iq_risk_chart.png", dpi=300)
+print("Visualization successfully saved as 'iq_risk_chart.png'")
+
+# Show the chart 
+plt.show()

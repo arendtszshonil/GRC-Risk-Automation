@@ -14,3 +14,6 @@ Risk Score = Asset Criticality x CVSS Base Score
 - **Live API Integration:** Fetches real-time CVE data from NIST.
 - **Weighted Risk Scoring:** Custom logic to prioritize remediation based on business impact.
 - **Automated Reporting:** Generates a prioritized Risk Register in CSV format for executive review.
+
+## 📊 Automated Risk Output
+![IQ Risk Chart](iq_risk_chart.png)
