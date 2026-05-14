@@ -16,4 +16,4 @@ Risk Score = Asset Criticality x CVSS Base Score
 - **Automated Reporting:** Generates a prioritized Risk Register in CSV format for executive review.
 
 ## 📊 Automated Risk Output
-![IQ Risk Chart](iq_risk_chart.png)
+![Risk Chart](engineering_risk_chart.png)
