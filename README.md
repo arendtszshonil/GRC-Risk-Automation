@@ -15,5 +15,5 @@ Risk Score = Asset Criticality x CVSS Base Score
 - **Weighted Risk Scoring:** Custom logic to prioritize remediation based on business impact.
 - **Automated Reporting:** Generates a prioritized Risk Register in CSV format for executive review.
 
-## 📊 Automated Risk Output
+## Automated Risk Output
 ![Risk Chart](engineering_risk_chart.png)
